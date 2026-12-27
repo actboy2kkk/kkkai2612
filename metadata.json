@@ -1,0 +1,6 @@
+{
+  "name": "글로벌 미식 가이드 (Global Gourmet Guide)",
+  "description": "국가별 및 카테고리별 최고의 맛집을 찾고 AI 리뷰 분석을 제공하는 서비스입니다.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
